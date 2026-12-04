@@ -1,0 +1,20 @@
+{
+  "name": "dnfile",
+  "package": "dnfile",
+  "version": "1.0.0",
+  "title": "مكتبة dnfile — مكتبة dnfile للغة APL للغة APL",
+  "description": "مكتبة dnfile للغة APL. كلمات عربية للغة APL تلف حزمة dnfile.",
+  "entry": "dnfile_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dnfile"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dnfile"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dnfile"
+}
