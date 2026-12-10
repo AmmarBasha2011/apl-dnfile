@@ -3,7 +3,7 @@
  "package": "dnfile",
  "version": "1.0.0",
  "title": "مكتبة dnfile للغة APL",
- "description": "مكتبة dnfile للغة APL. كلمات عربية للغة APL تلف حزمة dnfile.",
+ "description": "تحليل ملفات .NET التنفيذية بأسماء عربية: جداول البيانات الوصفية وقراءتها.",
  "entry": "dnfile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
